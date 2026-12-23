@@ -6,7 +6,7 @@
 1. 只改 index.html 的內容與樣式，不要新增框架、build 步驟或套件。維持單檔結構。
 2. 顏色集中在 index.html 上方的 CSS 變數區，改配色先改變數，不要到處寫死顏色。
 3. 產品狀態照實寫，狀態變更前先跟我確認。目前狀態：
-   - 蝦皮對帳：已上線，連結 https://shopee.cyanfeatherapps.com
+   - 青羽對帳：已上線，連結 https://shopee.cyanfeatherapps.com
    - SyncInbox：即將推出（Shopify 審核中，不要寫已上線）
    - 企業財務分析：開發中
    - COI Tracker：開發中
